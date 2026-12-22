@@ -1,0 +1,8 @@
+{
+  "name": "snefnug",
+  "owner": { "name": "LasseJulle" },
+  "description": "Quiet snowfall for the Claude Code desktop app",
+  "plugins": [
+    { "name": "snefnug", "source": "./", "description": "Quiet snowfall behind your chats. Turn it on or off with /snow." }
+  ]
+}

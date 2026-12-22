@@ -1,0 +1,11 @@
+{
+  "name": "snefnug",
+  "displayName": "Snefnug",
+  "version": "1.0.0",
+  "description": "Quiet snowfall behind your chats in the Claude Code desktop app. Turn it on or off with /snow.",
+  "author": { "name": "LasseJulle", "url": "https://github.com/LasseJulle" },
+  "homepage": "https://github.com/LasseJulle/snefnug",
+  "repository": "https://github.com/LasseJulle/snefnug",
+  "license": "MIT",
+  "keywords": ["theme", "backdrop", "snow", "winter", "desktop"]
+}
